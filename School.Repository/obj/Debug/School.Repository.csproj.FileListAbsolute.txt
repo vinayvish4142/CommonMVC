@@ -1,0 +1,16 @@
+E:\Projects\vinay\Common\School.Repository\bin\Debug\School.Repository.dll
+E:\Projects\vinay\Common\School.Repository\bin\Debug\School.Repository.pdb
+E:\Projects\vinay\Common\School.Repository\obj\Debug\School.Repository.csproj.AssemblyReference.cache
+E:\Projects\vinay\Common\School.Repository\obj\Debug\School.Repository.csproj.CoreCompileInputs.cache
+E:\Projects\vinay\Common\School.Repository\obj\Debug\School.Repository.dll
+E:\Projects\vinay\Common\School.Repository\obj\Debug\School.Repository.pdb
+E:\Projects\vinay\Common\School.Repository\bin\Debug\Common.dll
+E:\Projects\vinay\Common\School.Repository\bin\Debug\School.DAL.dll
+E:\Projects\vinay\Common\School.Repository\bin\Debug\School.Entity.dll
+E:\Projects\vinay\Common\School.Repository\bin\Debug\EntityFramework.dll
+E:\Projects\vinay\Common\School.Repository\bin\Debug\Common.pdb
+E:\Projects\vinay\Common\School.Repository\bin\Debug\School.DAL.pdb
+E:\Projects\vinay\Common\School.Repository\bin\Debug\School.DAL.dll.config
+E:\Projects\vinay\Common\School.Repository\bin\Debug\School.Entity.pdb
+E:\Projects\vinay\Common\School.Repository\bin\Debug\EntityFramework.xml
+E:\Projects\vinay\Common\School.Repository\obj\Debug\School.R.8B235D7E.Up2Date

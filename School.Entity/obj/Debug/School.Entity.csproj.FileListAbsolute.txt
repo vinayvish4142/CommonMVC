@@ -1,0 +1,9 @@
+E:\Projects\vinay\Common\School.Entity\bin\Debug\School.Entity.dll
+E:\Projects\vinay\Common\School.Entity\bin\Debug\School.Entity.pdb
+E:\Projects\vinay\Common\School.Entity\obj\Debug\School.Entity.csproj.AssemblyReference.cache
+E:\Projects\vinay\Common\School.Entity\obj\Debug\School.Entity.csproj.CoreCompileInputs.cache
+E:\Projects\vinay\Common\School.Entity\obj\Debug\School.Entity.dll
+E:\Projects\vinay\Common\School.Entity\obj\Debug\School.Entity.pdb
+E:\Projects\vinay\Common\School.Entity\bin\Debug\Common.dll
+E:\Projects\vinay\Common\School.Entity\bin\Debug\Common.pdb
+E:\Projects\vinay\Common\School.Entity\obj\Debug\School.E.5CEB8209.Up2Date
